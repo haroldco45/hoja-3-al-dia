@@ -22,4 +22,4 @@ jobs:
           git config user.name "robot-vibras"
           git config user.email "robot@vibraspositivashm.com"
           git add data/noticias.json
-          git diff --staged --quiet || (git commit -m "Noticias SIGEP 3.0 $(TZ=America/Bogota date '+%Y-%m-%d %H:%M')" && git push)
+          git diff --staged --quiet || (git commit -m "[skip netlify] Noticias SIGEP 3.0 $(TZ=America/Bogota date '+%Y-%m-%d %H:%M')" && git push)
